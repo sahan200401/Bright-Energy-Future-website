@@ -1,0 +1,144 @@
+/* General Styles */
+body {
+  font-family: 'Nunito', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+/* Hero Section */
+.hero {
+  background: url('geoThermal.jpg') no-repeat center center/cover;
+  border-bottom-left-radius:4000px ;
+  border-top-right-radius:4000px ;
+  margin-top: 20px;
+  height: 80vh;
+  width:98%;
+  margin-left: 20px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #ffcc00;
+  color: #333;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffb400;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* About Section */
+.about .container {
+  display: flex;
+  max-width: 1000px;
+  margin: auto;
+  align-items: center;
+  gap: 20px;
+}
+
+.about img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+.text {
+  flex: 1;
+  text-align: left;
+}
+
+/* Benefits Section */
+.benefits {
+  background: #fff;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+/* How It Works */
+.how-it-works {
+  background: #3cff0028;
+  color: #333;
+}
+
+.how-it-works .container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.step {
+  width: 250px;
+  text-align: center;
+}
+
+.step img {
+  width: 80px;
+  height: 80px;
+}
+
+/* CTA */
+.cta {
+  background: #222;
+  color: white;
+}
+
+.cta .btn {
+  background: white;
+  color: #ffcc00;
+}
